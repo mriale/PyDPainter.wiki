@@ -8,7 +8,7 @@
 * Picture/New - choose screen mode and resolution
   * ~~implement color paging for >32 colors~~
   * ~~fix aspect ratio for non-square pixels~~
-  * add settings persistence to support default screen mode
+  * ~~add settings persistence to support default screen mode~~
 * Picture/Screen Format - convert mode and resolution
 
 #### Branch about_version (not started)
