@@ -9,7 +9,9 @@
   * ~~implement color paging for >32 colors~~
   * ~~fix aspect ratio for non-square pixels~~
   * ~~add settings persistence to support default screen mode~~
-* Picture/Screen Format - convert mode and resolution
+* ~~Picture/Screen Format - convert mode and resolution~~
+  * ~~implement changes for extra halfbright mode~~
+  * ~~add more demo pics now that color depth can be changed~~
 
 #### Branch about_version (not started)
 * Picture/About - give version info
