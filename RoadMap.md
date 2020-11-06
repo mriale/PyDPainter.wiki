@@ -32,5 +32,6 @@
 
 ### Version 1.0
 
+### Future versions
 * Animation
 * Font tool - load Amiga B&W and color fonts
