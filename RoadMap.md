@@ -4,17 +4,21 @@
 
 ### Beta
 
-#### Branch screen_format (in progress)
+#### Branch screen_format (completed)
 * Picture/New - choose screen mode and resolution
   * ~~implement color paging for >32 colors~~
   * ~~fix aspect ratio for non-square pixels~~
   * ~~add settings persistence to support default screen mode~~
-* ~~Picture/Screen Format - convert mode and resolution~~
+* Picture/Screen Format - convert mode and resolution* 
   * ~~implement changes for extra halfbright mode~~
   * ~~add more demo pics now that color depth can be changed~~
 
-#### Branch about_version (not started)
+#### Branch about_version (in progress)
 * Picture/About - give version info
+  * name/version number
+  * author(s)
+  * picture
+  * free memory or stats?
 
 #### Branch font_tool (not started)
 * Font tool - change fonts
