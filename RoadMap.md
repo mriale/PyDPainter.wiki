@@ -13,20 +13,20 @@
   * ~~implement changes for extra halfbright mode~~
   * ~~add more demo pics now that color depth can be changed~~
 
-#### Branch about_version (completed)
+#### Branch about_version (completed) v0.8
 * Picture/About - give version info
   * ~~name/version number~~
   * ~~author~~
   * ~~picture~~
   * ~~license~~
 
-#### Branch font_tool (not started)
+#### Branch font_tool (not started) v0.85
 * Font tool - change fonts
 
-#### Branch brush_menu (not started)
+#### Branch brush_menu (not started) v.9
 * Brush menu - implement all
 
-#### Branch prefs_menu (not started)
+#### Branch prefs_menu (not started) v.95
 * Prefs/Coords
 * Prefs/AutoTransp
 
