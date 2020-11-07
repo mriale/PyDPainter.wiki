@@ -13,12 +13,12 @@
   * ~~implement changes for extra halfbright mode~~
   * ~~add more demo pics now that color depth can be changed~~
 
-#### Branch about_version (in progress)
+#### Branch about_version (completed)
 * Picture/About - give version info
-  * name/version number
-  * author(s)
-  * picture
-  * free memory or stats?
+  * ~~name/version number~~
+  * ~~author~~
+  * ~~picture~~
+  * ~~license~~
 
 #### Branch font_tool (not started)
 * Font tool - change fonts
