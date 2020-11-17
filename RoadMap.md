@@ -20,7 +20,7 @@
   * ~~picture~~
   * ~~license~~
 
-#### Branch font_tool (not started) v0.85
+#### Branch font_tool (in progress) v0.85
 * Font tool - change fonts
 
 #### Branch brush_menu (not started) v.9
