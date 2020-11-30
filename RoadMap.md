@@ -1,6 +1,7 @@
 # Road Map
 
 ## Features to implement in order
+This is the current plan to move to a usable program. The features, versions, and order may change.
 
 ### Beta
 
@@ -20,13 +21,17 @@
   * ~~picture~~
   * ~~license~~
 
-#### Branch font_tool (in progress) v0.85
+#### Branch font_tool (in progress) v0.9.1
 * Font tool - change fonts
 
-#### Branch brush_menu (not started) v.9
+#### Branch brush_menu (not started) v0.9.2
 * Brush menu - implement all
+* Picture (Flip, Change Color, and Spare) - implement submenus
 
-#### Branch prefs_menu (not started) v.95
+#### Branch mode_menu (not started) v0.9.3
+* Mode menu - implement Smear, Shade, Blend, Smooth
+
+#### Branch prefs_menu (not started) v0.9.4
 * Prefs/Coords
 * Prefs/AutoTransp
 
