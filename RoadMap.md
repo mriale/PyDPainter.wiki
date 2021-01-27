@@ -28,10 +28,10 @@ This is the current plan to move to a usable program. The features, versions, an
 * Brush menu - implement all
   * Open
   * Save as...
-  * Restore
-  * Size
+  * ~~Restore~~
+  * ~~Size~~
   * ~~Flip~~
-  * Edge
+  * ~~Edge~~
   * Rotate
   * Change Color
   * Bend
