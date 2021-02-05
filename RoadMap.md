@@ -32,7 +32,7 @@ This is the current plan to move to a usable program. The features, versions, an
   * ~~Size~~
   * ~~Flip~~
   * ~~Edge~~
-  * Rotate
+  * ~~Rotate~~
   * Change Color
   * Bend
   * Handle
