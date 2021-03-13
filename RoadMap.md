@@ -37,7 +37,7 @@ This is the current plan to move to a usable program. The features, versions, an
   * Bend
   * Handle
 * Picture - implement submenus
-  * Flip
+  * ~~Flip~~
   * Change Color
   * Spare
 
