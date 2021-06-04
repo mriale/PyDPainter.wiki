@@ -26,19 +26,19 @@ This is the current plan to move to a usable program. The features, versions, an
 
 #### Branch brush_menu (in progress) v0.9.2
 * Brush menu - implement all
-  * Open
-  * Save as...
+  * ~~Open~~
+  * ~~Save as...~~
   * ~~Restore~~
   * ~~Size~~
   * ~~Flip~~
   * ~~Edge~~
   * ~~Rotate~~
-  * Change Color
+  * ~~Change Color~~
   * ~~Bend~~
   * ~~Handle~~
 * Picture - implement submenus
   * ~~Flip~~
-  * Change Color
+  * ~~Change Color~~
   * Spare
 
 #### Branch mode_menu (not started) v0.9.3
