@@ -39,7 +39,7 @@ This is the current plan to move to a usable program. The features, versions, an
 * Picture - implement submenus
   * ~~Flip~~
   * ~~Change Color~~
-  * Spare
+  * ~~Spare~~
 
 #### Branch mode_menu (not started) v0.9.3
 * Mode menu - implement Smear, Shade, Blend, Smooth
