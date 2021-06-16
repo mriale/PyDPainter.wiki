@@ -24,7 +24,7 @@ This is the current plan to move to a usable program. The features, versions, an
 #### Branch font_tool (completed) v0.9.1
 * Font tool - change fonts
 
-#### Branch brush_menu (in progress) v0.9.2
+#### Branch brush_menu (completed) v0.9.2
 * Brush menu - implement all
   * ~~Open~~
   * ~~Save as...~~
@@ -41,7 +41,7 @@ This is the current plan to move to a usable program. The features, versions, an
   * ~~Change Color~~
   * ~~Spare~~
 
-#### Branch mode_menu (not started) v0.9.3
+#### Branch mode_menu (in progress) v0.9.3
 * Mode menu - implement Smear, Shade, Blend, Smooth
 
 #### Branch prefs_menu (not started) v0.9.4
