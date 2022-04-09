@@ -42,7 +42,7 @@ This is the current plan to move to a usable program. The features, versions, an
   * ~~Spare~~
 
 #### Branch develop (in progress) v0.9.3
-* Mode menu - implement ~~Smear~~, Shade, Blend, Smooth
+* Mode menu - implement ~~Smear~~, ~~Shade~~, Blend, ~~Smooth~~
 
 #### Branch develop (not started) v0.9.4
 * Prefs/Coords
