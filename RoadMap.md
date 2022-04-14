@@ -50,12 +50,12 @@ This is the current plan to move to a usable program. The features, versions, an
 
 #### Branch develop (not started) v0.9.5
 * import non-standard image sizes and formats
-** for large images:
-*** crop
-*** scale
-*** implement large page size
-** for images smaller than 320x200:
-*** implement checkerboard in out-of-bound areas
+  * for large images:
+    * crop
+    * scale
+    * implement large page size
+  * for images smaller than 320x200:
+    * implement checkerboard in out-of-bound areas
 
 ### Version 1.0
 
