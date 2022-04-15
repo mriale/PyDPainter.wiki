@@ -44,11 +44,11 @@ This is the current plan to move to a usable program. The features, versions, an
 #### Branch develop (completed) v0.9.3
 * Mode menu - implement ~~Smear~~, ~~Shade~~, ~~Blend~~, ~~Smooth~~
 
-#### Branch develop (in progress) v0.9.4
+#### Branch develop (completed) v0.9.4
 * ~~Prefs/Coords~~
-* Prefs/AutoTransp
+* ~~Prefs/AutoTransp~~
 
-#### Branch develop (not started) v0.9.5
+#### Branch develop (in progress) v0.9.5
 * import non-standard image sizes and formats
   * for large images:
     * crop
