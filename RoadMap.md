@@ -53,9 +53,9 @@ This is the current plan to move to a usable program. The features, versions, an
   * for large images:
     * crop
     * scale
-    * implement large page size
+    * ~~implement large page size~~
   * for images smaller than 320x200:
-    * implement checkerboard in out-of-bound areas
+    * ~~implement checkerboard in out-of-bound areas~~
 
 ### Version 1.0
 
