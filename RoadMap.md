@@ -51,11 +51,21 @@ This is the current plan to move to a usable program. The features, versions, an
 #### Branch develop (in progress) v0.9.5
 * import non-standard image sizes and formats
   * for large images:
-    * crop
-    * scale
     * ~~implement large page size~~
   * for images smaller than 320x200:
     * ~~implement checkerboard in out-of-bound areas~~
+* fix crashing bugs
+  * ~~work around SDL2 timer bug~~
+  * ~~make sure window can't be resized larger than the desktop~~
+* ~~improve logo to be more colorful~~
+* add VGA (VESA) modes
+  * ~~implement display info database generated from spreadsheet~~
+  * ~~MCGA: 320x200~~
+  * ~~VGA: 640x480~~
+  * ~~SVGA: 800x600~~
+  * ~~XGA: 1024x768~~
+* maintain Raspberry Pi compatibility
+  * ~~downgraded pygame API calls to 1.9.6~~
 
 ### Version 1.0
 
