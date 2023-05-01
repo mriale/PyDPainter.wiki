@@ -8,6 +8,7 @@ This is the current plan to move to a usable program. The features, versions, an
 * Post-1.0 cleanup
   * https://github.com/mriale/PyDPainter/milestone/1
 * Stencil
+  * https://github.com/mriale/PyDPainter/milestone/2
 * Background
 * Perspective mode
 * Font tool - load Amiga B&W and color fonts
