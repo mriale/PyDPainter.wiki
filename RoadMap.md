@@ -11,13 +11,13 @@ This is the current plan to move to a usable program. The features, versions, an
   * https://github.com/mriale/PyDPainter/milestone/2
 * 1.2 Background
   * https://github.com/mriale/PyDPainter/milestone/3
-* 1.3 Perspective mode
-* 1.4 Font tool - load Amiga B&W and color fonts
 
 ### Version 2.0 (DPaint II level)
 
 * Animation
 * Animbrushes
 * Move Requestor (or equivalent)
+* Deferred from 1.3: Perspective mode
+* Deferred from 1.4: Font tool - load Amiga B&W and color fonts~~
 
 ### Version 3.0  (DPaint III level)
