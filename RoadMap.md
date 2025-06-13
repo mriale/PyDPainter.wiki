@@ -19,8 +19,15 @@ This is the current plan to move to a usable program. The features, versions, an
 * 2.1 Animbrushes
   * https://github.com/mriale/PyDPainter/milestone/5
 * 2.2 Move Requestor (or equivalent)
-  * Line Spacing requestor with scaling and rotation
+  * Line Spacing requestor evolve to Brush Trails with scaling and rotation and enveloppes
     * [Issue #123](https://github.com/mriale/PyDPainter/issues/123)
+  * New mouse-wheel and `9` `0` key to resize and rotate brushes with UX in menu bar
+  * Better MacOS app and interface
+  * WINDOWS .exe signed release (So antimalwares won't trigger so often)
+  * Pull down menus for laptop use
+  * New Sys File Dialog prefs : use default ssytem file requester in windows mode
+
+* 2.3 Palettes and gradient improvements
   * importing palettes and improve picking colors from photo references
   * add new gradient modes, especially circle and linear rotatable
   * add size changes and easier export for modern displays
