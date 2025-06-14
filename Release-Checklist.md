@@ -17,5 +17,6 @@
 - [ ] Finalize Flathub build
 - [ ] Refresh web site from Github
 - [ ] Upload release video (if any)
+- [ ] Update `README.md` with video link
 - [ ] Publish Facebook notice
 - [ ] Publish X notice
