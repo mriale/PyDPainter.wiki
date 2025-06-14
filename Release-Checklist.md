@@ -11,7 +11,7 @@
 - [x] Make sure Windows EXE works
 - [x] Checkout `master` on Mac and build .app
 - [x] Make sure Mac .app works
-- [ ] Create Github release, uploading the executables
+- [x] Create Github release, uploading the executables
 - [ ] Update Flathub release files for testing
 - [ ] Test Flathub build
 - [ ] Finalize Flathub build
