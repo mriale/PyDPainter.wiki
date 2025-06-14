@@ -6,11 +6,11 @@
 - Create change lists
   - [x] Full change list for Guthub release
   - [x] Abbreviated change list for social media
-- [ ] Checkout `master` on Windows and build EXE
-- [ ] Sign Windows EXE
-- [ ] Make sure Windows EXE works
-- [ ] Checkout `master` on Mac and build .app
-- [ ] Make sure Mac .app works
+- [x] Checkout `master` on Windows and build EXE
+- [x] Sign Windows EXE
+- [x] Make sure Windows EXE works
+- [x] Checkout `master` on Mac and build .app
+- [x] Make sure Mac .app works
 - [ ] Create Github release, uploading the executables
 - [ ] Update Flathub release files for testing
 - [ ] Test Flathub build
