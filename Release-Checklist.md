@@ -1,0 +1,21 @@
+# Release Checklist
+
+- [x] Make sure all issues for the milestone are closed
+- [x] Remove "beta" text from `version.py`
+- [x] Merge `develop` into `master`
+- Create change lists
+  - [ ] Full change list for Guthub release
+  - [ ] Abbreviated change list for social media
+- [ ] Checkout `master` on Windows and build EXE
+- [ ] Sign Windows EXE
+- [ ] Make sure Windows EXE works
+- [ ] Checkout `master` on Mac and build .app
+- [ ] Make sure Mac .app works
+- [ ] Create Github release, uploading the executables
+- [ ] Update Flathub release files for testing
+- [ ] Test Flathub build
+- [ ] Finalize Flathub build
+- [ ] Refresh web site from Github
+- [ ] Upload release video (if any)
+- [ ] Publish Facebook notice
+- [ ] Publish X notice
