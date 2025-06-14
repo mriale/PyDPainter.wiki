@@ -4,8 +4,8 @@
 - [x] Remove "beta" text from `version.py`
 - [x] Merge `develop` into `master`
 - Create change lists
-  - [ ] Full change list for Guthub release
-  - [ ] Abbreviated change list for social media
+  - [x] Full change list for Guthub release
+  - [x] Abbreviated change list for social media
 - [ ] Checkout `master` on Windows and build EXE
 - [ ] Sign Windows EXE
 - [ ] Make sure Windows EXE works
