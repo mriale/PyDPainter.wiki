@@ -5,7 +5,7 @@
 | `F9` | Show / hide title bar | Draw Mode: Tint |
 | `F10` | Show / hide tool bar | Toggle menu, anim AND tool bars |
 | `F11` | :heavy_multiplication_x: | Full screen mode |
-| `F12` | | Toogle Retro scanline |
+| `F12` | :heavy_multiplication_x: | Toogle Retro scanline |
 | `9` and `10` | :heavy_multiplication_x:  | Rotate Brush by 1° |
 | `Alt-g` | :heavy_multiplication_x: | Grab Grid wizard |
 | MouseWheel | :heavy_multiplication_x: | Resize Brush (above default brushes in tool bar) |
