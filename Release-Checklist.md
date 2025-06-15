@@ -17,7 +17,6 @@
 - [ ] Finalize Flathub build
 - [x] Upload release video (if any)
 - [x] Update `README.md` with video link
-- [ ] Update `iff_pics.zip` with new pics
-- [ ] Refresh web site from Github
+- [x] Refresh web site from Github
 - [ ] Publish Facebook notice
 - [ ] Publish X notice
