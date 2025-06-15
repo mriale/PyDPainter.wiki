@@ -15,8 +15,8 @@
 - [ ] Update Flathub release files for testing
 - [ ] Test Flathub build
 - [ ] Finalize Flathub build
-- [ ] Upload release video (if any)
-- [ ] Update `README.md` with video link
+- [x] Upload release video (if any)
+- [x] Update `README.md` with video link
 - [ ] Update `iff_pics.zip` with new pics
 - [ ] Refresh web site from Github
 - [ ] Publish Facebook notice
