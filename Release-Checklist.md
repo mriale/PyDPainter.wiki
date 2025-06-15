@@ -12,11 +12,11 @@
 - [x] Checkout `master` on Mac and build .app
 - [x] Make sure Mac .app works
 - [x] Create Github release, uploading the executables
-- [ ] Update Flathub release files for testing
+- [x] Update Flathub release files for testing
 - [ ] Test Flathub build
 - [ ] Finalize Flathub build
 - [x] Upload release video (if any)
 - [x] Update `README.md` with video link
 - [x] Refresh web site from Github
-- [ ] Publish Facebook notice
-- [ ] Publish X notice
+- [x] Publish Facebook notice
+- [x] Publish X notice
