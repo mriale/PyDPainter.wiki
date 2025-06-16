@@ -14,7 +14,7 @@
 - [x] Create Github release, uploading the executables
 - [x] Update Flathub release files for testing
 - [x] Test Flathub build
-- [ ] Finalize Flathub build
+- [x] Finalize Flathub build
 - [x] Upload release video (if any)
 - [x] Update `README.md` with video link
 - [x] Refresh web site from Github
