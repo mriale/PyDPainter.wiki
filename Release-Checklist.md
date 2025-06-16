@@ -13,7 +13,7 @@
 - [x] Make sure Mac .app works
 - [x] Create Github release, uploading the executables
 - [x] Update Flathub release files for testing
-- [ ] Test Flathub build
+- [x] Test Flathub build
 - [ ] Finalize Flathub build
 - [x] Upload release video (if any)
 - [x] Update `README.md` with video link
