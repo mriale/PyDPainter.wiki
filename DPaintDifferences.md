@@ -19,4 +19,4 @@ Load / Save GIF | :heavy_multiplication_x: | :heavy_check_mark:  |
 Load / Save animated GIF | :heavy_multiplication_x: | :heavy_check_mark:  |
 Load / Save ANIM5 | :heavy_check_mark: | :heavy_check_mark:  |
 Load / Save ANIM7 and ANIM8| :heavy_check_mark: | :heavy_multiplication_x: |
-Multiple UNDO/REDO | :heavy_multiplication_x: limited | :heavy_check_mark: up to 25 |
+Multiple UNDO/REDO | :heavy_multiplication_x: limited | :heavy_check_mark: up to 256 |
