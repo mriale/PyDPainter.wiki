@@ -6,8 +6,8 @@
 | `F10` | Show / hide tool bar | Toggle menu, anim AND tool bars |
 | `F11` | :heavy_multiplication_x: | Full screen mode |
 | `F12` | :heavy_multiplication_x: | Toogle Retro scanline |
-| `9` and `10` | :heavy_multiplication_x:  | Rotate Brush by 1° |
-| `Alt-g` | :heavy_multiplication_x: | Grab Grid wizard |
+| `9` and `0` | :heavy_multiplication_x:  | Rotate Brush by 1° |
+| `Alt-g` | :heavy_multiplication_x: | Grab Brush Grid requestor |
 | MouseWheel | :heavy_multiplication_x: | Resize Brush (above default brushes in tool bar) |
 | Stencils |  Still Picture only | Animation supported |
 | Background | Still Picture only ? | Animation supported |
