@@ -21,3 +21,4 @@
 - [ ] Publish blog post
 - [ ] Publish Facebook notice
 - [ ] Publish X notice
+- [ ] Update PyGame web site
