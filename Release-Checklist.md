@@ -1,22 +1,23 @@
 # Release Checklist
 
-- [x] Make sure all issues for the milestone are closed
-- [x] Remove "beta" text from `version.py`
-- [x] Merge `develop` into `master`
+- [ ] Make sure all issues for the milestone are closed
+- [ ] Remove "beta" text from `version.py`
+- [ ] Merge `develop` into `master`
 - Create change lists
-  - [x] Full change list for Guthub release
-  - [x] Abbreviated change list for social media
-- [x] Checkout `master` on Windows and build EXE
-- [x] Sign Windows EXE
-- [x] Make sure Windows EXE works
-- [x] Checkout `master` on Mac and build .app
-- [x] Make sure Mac .app works
-- [x] Create Github release, uploading the executables
-- [x] Update Flathub release files for testing
-- [x] Test Flathub build
-- [x] Finalize Flathub build
-- [x] Upload release video (if any)
-- [x] Update `README.md` with video link
-- [x] Refresh web site from Github
-- [x] Publish Facebook notice
-- [x] Publish X notice
+  - [ ] Full change list for Guthub release
+  - [ ] Abbreviated change list for social media
+- [ ] Checkout `master` on Windows and build EXE
+- [ ] Sign Windows EXE
+- [ ] Make sure Windows EXE works
+- [ ] Checkout `master` on Mac and build .app
+- [ ] Make sure Mac .app works
+- [ ] Create Github release, uploading the executables
+- [ ] Update Flathub release files for testing
+- [ ] Test Flathub build
+- [ ] Finalize Flathub build
+- [ ] Upload release video (if any)
+- [ ] Update `README.md` with video link
+- [ ] Refresh web site from Github
+- [ ] Publish blog post
+- [ ] Publish Facebook notice
+- [ ] Publish X notice
