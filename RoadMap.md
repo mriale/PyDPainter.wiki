@@ -30,6 +30,7 @@ This is the current plan to move to a usable program. The features, versions, an
 * 2.3 Palettes and gradient improvements
   * importing palettes and improve picking colors from photo references
   * add new gradient modes, especially circle and linear rotatable
+  * add new gradient dithering patterns
   * add size changes and easier export for modern displays
 * Deferred from 1.3: Perspective mode
 * Deferred from 1.4: Font tool - load Amiga B&W and color fonts~~
